@@ -1,0 +1,952 @@
+
+> speakup-backend@0.1.0 dev
+> nodemon server.js
+
+[33m[nodemon] 2.0.22[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 500Error: Post validation failed: user: Cast to ObjectId failed [32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: BeuErlNjdgHemq1sAAAB
+User Raman joined with socket BeuErlNjdgHemq1sAAAB
+User Raman disconnected
+socket disconnected: BeuErlNjdgHemq1sAAAB
+socket connected: h4h5OMrX3g1a5KzlAAAD
+User Raman joined with socket h4h5OMrX3g1a5KzlAAAD
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: 5IR_FzZM7oElSQdaAAAB
+User Raman joined with socket 5IR_FzZM7oElSQdaAAAB
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: 8Ba-JNV_iNMMlfQNAAAB
+User Raman joined with socket 8Ba-JNV_iNMMlfQNAAAB
+socket connected: B40JzEL98jEGw3PsAAAD
+User Raman joined with socket B40JzEL98jEGw3PsAAAD
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: sQ5Lcicx1rCo0LcoAAAC
+socket connected: NjguALAwhWJ_jTsRAAAD
+User Raman joined with socket sQ5Lcicx1rCo0LcoAAAC
+User Raman joined with socket NjguALAwhWJ_jTsRAAAD
+socket connected: wJ8r9pim7onHwbLLAAAF
+User Raman joined with socket wJ8r9pim7onHwbLLAAAF
+User Raman disconnected
+socket disconnected: wJ8r9pim7onHwbLLAAAF
+socket connected: MLlla3K0gRfzVk8kAAAH
+User Raman joined with socket MLlla3K0gRfzVk8kAAAH
+Socket MLlla3K0gRfzVk8kAAAH joined room chat_Raman_1
+Socket MLlla3K0gRfzVk8kAAAH joined room chat_Raman_2
+Socket MLlla3K0gRfzVk8kAAAH joined room chat_Raman_3
+User Raman disconnected
+socket disconnected: MLlla3K0gRfzVk8kAAAH
+socket connected: lDIOHs0jW_j5-rc7AAAJ
+User Raman joined with socket lDIOHs0jW_j5-rc7AAAJ
+User Raman disconnected
+socket disconnected: lDIOHs0jW_j5-rc7AAAJ
+socket connected: 2QlMd9CnydUA29yEAAAL
+User Raman joined with socket 2QlMd9CnydUA29yEAAAL
+User Raman disconnected
+socket disconnected: 2QlMd9CnydUA29yEAAAL
+socket connected: 9nv3PIeFcRNx4cDdAAAN
+User Raman joined with socket 9nv3PIeFcRNx4cDdAAAN
+User Raman disconnected
+socket disconnected: 9nv3PIeFcRNx4cDdAAAN
+socket disconnected: sQ5Lcicx1rCo0LcoAAAC
+socket disconnected: NjguALAwhWJ_jTsRAAAD
+Up/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:18:23 {
+  stringValue: '"Jannat"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Jannat',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "Jannat" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:18:23 {
+  stringValue: '"Jannat"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Jannat',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "Jannat" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:67:27 {
+  stringValue: '"Jannat"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Jannat',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "Jannat" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:67:27 {
+  stringValue: '"Jannat"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Jannat',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "Jannat" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:67:27 {
+  stringValue: '"Jannat"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Jannat',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "reactedBy" because of "BSONError"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+    at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+    at Arguments.map (<anonymous>)
+    at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+    at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'reactedBy',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at Proxy._cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:250:43)
+      at Proxy._mapCast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:263:17)
+      at Arguments.map (<anonymous>)
+      at Proxy.push (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/types/array/methods/index.js:695:21)
+      at /home/navgurukul/SpeakUp/backend/routes/posts.js:105:24
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5),
+  valueType: 'string'
+}
+CastError: Cast to ObjectId failed for value "Raman" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:67:27 {
+  stringValue: '"Raman"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'Raman',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._find (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2263:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "testuser" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:18:23 {
+  stringValue: '"testuser"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'testuser',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+CastError: Cast to ObjectId failed for value "testuser" (type string) at path "user" for model "Mood"
+    at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:250:11)
+    at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+    at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+    at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+    at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+    at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+    at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+    at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/navgurukul/SpeakUp/backend/routes/mood.js:18:23 {
+  stringValue: '"testuser"',
+  messageFormat: undefined,
+  kind: 'ObjectId',
+  value: 'testuser',
+  path: 'user',
+  reason: BSONError: Argument passed in must be a string of 12 bytes or a string of 24 hex characters or an integer
+      at new ObjectId (/home/navgurukul/SpeakUp/backend/node_modules/bson/lib/bson.cjs:2055:23)
+      at castObjectId (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast/objectid.js:25:12)
+      at ObjectId.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schema/objectid.js:248:12)
+      at SchemaType.applySetters (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1219:12)
+      at SchemaType.castForQuery (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/schematype.js:1633:15)
+      at cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/cast.js:389:32)
+      at Query.cast (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4927:12)
+      at Query._castConditions (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2237:10)
+      at model.Query._findOne (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:2533:8)
+      at model.Query.exec (/home/navgurukul/SpeakUp/backend/node_modules/mongoose/lib/query.js:4447:28),
+  valueType: 'string',
+  model: Model { Mood }
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: gijzaucO7nfTU8fjAAAB
+User Raman joined with socket gijzaucO7nfTU8fjAAAB
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: _pw1xW2mQTGkBzH0AAAB
+User Raman joined with socket _pw1xW2mQTGkBzH0AAAB
+User Raman disconnected
+socket disconnected: _pw1xW2mQTGkBzH0AAAB
+socket connected: fGDrReITQSk_YMRBAAAD
+User Raman joined with socket fGDrReITQSk_YMRBAAAD
+User Raman disconnected
+socket disconnected: fGDrReITQSk_YMRBAAAD
+socket connected: hdteRTeciY08-AgYAAAF
+User Raman joined with socket hdteRTeciY08-AgYAAAF
+User Raman disconnected
+socket disconnected: hdteRTeciY08-AgYAAAF
+socket connected: p4WFF1las5ad__0QAAAH
+User Raman joined with socket p4WFF1las5ad__0QAAAH
+User Raman disconnected
+socket disconnected: p4WFF1las5ad__0QAAAH
+socket connected: N428SaR6-df7q2-SAAAJ
+User Raman joined with socket N428SaR6-df7q2-SAAAJ
+User Raman disconnected
+socket disconnected: N428SaR6-df7q2-SAAAJ
+socket connected: dFHKU2vxMqjLIi28AAAL
+User Raman joined with socket dFHKU2vxMqjLIi28AAAL
+socket connected: kFj1nrmd84MD169TAAAN
+User Raman joined with socket kFj1nrmd84MD169TAAAN
+Socket kFj1nrmd84MD169TAAAN joined room chat_Raman_1
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: 2Qvsn4oP--u3FsaoAAAB
+User Raman joined with socket 2Qvsn4oP--u3FsaoAAAB
+socket connected: Z7VJHJ_0PrfXxaLqAAAD
+User Raman joined with socket Z7VJHJ_0PrfXxaLqAAAD
+User Raman disconnected
+socket disconnected: Z7VJHJ_0PrfXxaLqAAAD
+socket connected: RV4e78BYmVAlREw4AAAF
+User Raman joined with socket RV4e78BYmVAlREw4AAAF
+User Raman disconnected
+socket disconnected: RV4e78BYmVAlREw4AAAF
+socket connected: 1wXiYKQgQRKhUDQfAAAH
+User Raman joined with socket 1wXiYKQgQRKhUDQfAAAH
+User Raman disconnected
+socket disconnected: 1wXiYKQgQRKhUDQfAAAH
+socket disconnected: 2Qvsn4oP--u3FsaoAAAB
+socket connected: beJyjnujr8A6jxw3AAAJ
+User Raman joined with socket beJyjnujr8A6jxw3AAAJ
+User Raman disconnected
+socket disconnected: beJyjnujr8A6jxw3AAAJ
+socket connected: qFMBEaGxNJXxA_ZKAAAL
+User Raman joined with socket qFMBEaGxNJXxA_ZKAAAL
+socket connected: hnMZiRgMVRbHzoMJAAAN
+User Raman joined with socket hnMZiRgMVRbHzoMJAAAN
+socket connected: fI949FNLWmy-AzWkAAAP
+User Raman joined with socket fI949FNLWmy-AzWkAAAP
+User Raman disconnected
+socket disconnected: fI949FNLWmy-AzWkAAAP
+socket connected: GgR-JeIaJ-4DlfewAAAR
+User Raman joined with socket GgR-JeIaJ-4DlfewAAAR
+User Raman disconnected
+socket disconnected: GgR-JeIaJ-4DlfewAAAR
+socket connected: GUufDwljKSr2cPdPAAAT
+User Raman joined with socket GUufDwljKSr2cPdPAAAT
+socket disconnected: hnMZiRgMVRbHzoMJAAAN
+socket disconnected: qFMBEaGxNJXxA_ZKAAAL
+socket connected: WqtFmAuKVsTIH7d9AAAW
+socket connected: ynfcY6onx5WpYiBsAAAX
+User Raman joined with socket WqtFmAuKVsTIH7d9AAAW
+User Raman joined with socket ynfcY6onx5WpYiBsAAAX
+socket disconnected: GUufDwljKSr2cPdPAAAT
+socket connected: IejAyGOUZilIjDslAAAZ
+User Raman joined with socket IejAyGOUZilIjDslAAAZ
+Socket IejAyGOUZilIjDslAAAZ joined room chat_Raman_3
+Socket IejAyGOUZilIjDslAAAZ joined room chat_Raman_1
+Socket IejAyGOUZilIjDslAAAZ joined room chat_Raman_2
+User Raman disconnected
+socket disconnected: IejAyGOUZilIjDslAAAZ
+socket connected: QF78Vdz-Yz1y9mOWAAAb
+User Raman joined with socket QF78Vdz-Yz1y9mOWAAAb
+User Raman disconnected
+socket disconnected: QF78Vdz-Yz1y9mOWAAAb
+socket connected: cgxb3ajI9cmdADM6AAAd
+User Raman joined with socket cgxb3ajI9cmdADM6AAAd
+Socket cgxb3ajI9cmdADM6AAAd joined room chat_Raman_3
+User Raman disconnected
+socket disconnected: cgxb3ajI9cmdADM6AAAd
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: hq3EiCPKpfBRmJjEAAAC
+socket connected: yAGvnt-Vu2tGEodYAAAD
+User Raman joined with socket yAGvnt-Vu2tGEodYAAAD
+User Raman joined with socket hq3EiCPKpfBRmJjEAAAC
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: MQZvQx-Vwk7aDxm3AAAC
+socket connected: EcGrjBNnkS8_K6ngAAAD
+User Raman joined with socket EcGrjBNnkS8_K6ngAAAD
+User Raman joined with socket MQZvQx-Vwk7aDxm3AAAC
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Server running on port 5001
+socket connected: 592A11-l9me-ZrGjAAAC
+socket connected: VwbgHNqwduW9JFDYAAAD
+User Raman joined with socket 592A11-l9me-ZrGjAAAC
+User Raman joined with socket VwbgHNqwduW9JFDYAAAD
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+MongoDB connected
+DB connected
+Port 5001 in use, trying 5002...
+Server running on port 5001
+Server running on port 5002
